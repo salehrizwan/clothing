@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>S&R Fashion</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header>
+  <div class="logo">S&R</div>
+  <nav>
+    <a onclick="showPage('home')">Home</a>
+    <a onclick="showPage('shop')">Shop</a>
+    <a onclick="showPage('about')">About</a>
+  </nav>
+</header>
+
+<!-- HOME PAGE -->
+<section id="home" class="active">
+  <div class="hero">
+    <h1>New Fashion Collection</h1>
+    <p>Modern, soft and elegant clothing brand S&R</p>
+    <button class="btn" onclick="showPage('shop')">Shop Now</button>
+  </div>
+</section>
+
+<!-- SHOP PAGE -->
+<section id="shop">
+  <h2>Our Collection</h2>
+  <div class="grid">
+    <div class="card">
+      <img src="./1dc4751bb95e6a2f5f4c9b445559e8b8e7c20a0e.avif" />
+      <h3>Jacket</h3>
+      <p>$49</p>
+    </div>
+    <div class="card">
+      <img src="./Semi Oversized Summer Rugby T-shirt_Black.png" />
+      <h3>T-Shirt</h3>
+      <p>$40</p>
+    </div>
+    <div class="card">
+      <img src="./download.png" />
+      <h3>Jeans</h3>
+      <p>$39</p>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT PAGE -->
+<section id="about">
+  <h2>About S&R</h2>
+  <p>
+    S&R is a modern fashion brand focused on soft, minimal and elegant clothing.
+  </p>
+</section>
+
+<footer>
+  © 2026 S&R Fashion
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
